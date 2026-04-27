@@ -2,7 +2,7 @@ body {
     font-family: Arial, sans-serif;
     margin: 20px;
     line-height: 1.5;
-    background-color: #f5f5f5;
+    background-color: #555555;
   }
   
   main {
@@ -11,13 +11,13 @@ body {
   }
   
   .contenedor {
-    background-color: white;
+    background-color: rgb(235, 235, 235);
     padding: 24px;
     border-radius: 8px;
   }
   
   h1 {
-    font-size: 28px;
+    font-size: 32px;
     margin-bottom: 12px;
   }
   
@@ -36,6 +36,7 @@ body {
   label {
     display: block;
     margin-bottom: 6px;
+    font-weight: bold; /*negrita*/
   }
   
   input,
@@ -51,8 +52,9 @@ body {
   }
   
   button {
-    padding: 10px 16px;
-    font-size: 16px;
+    padding: 10px 23px;
+    font-size: 20px;
     cursor: pointer;
+    background-color: #ebe715;
   }
   

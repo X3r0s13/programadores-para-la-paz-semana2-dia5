@@ -1,35 +1,46 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: David Casanova
+Fecha: 27 de abril del 2026
+Nombre de la rama: jose_david_casanova_lazaro
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta: Sí, porque el encabezado “Formulario Participa” identifica de manera inmediata el propósito 
+del formulario y permite que el usuario entienda para qué sirve antes de interactuar con él.
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta: Sí, porque incluye un texto introductorio que informa que los datos serán utilizados únicamente
+con fines de participación ciudadana, lo que aporta transparencia al proceso.
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta: Sí, porque cada campo del formulario está acompañado por una etiqueta visible mediante la etiqueta
+<label>, facilitando la comprensión del contenido solicitado.
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta: Sí, porque las instrucciones y los nombres de los campos utilizan palabras claras que pueden ser 
+entendidas fácilmente por distintos tipos de usuarios.
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta: Sí, porque únicamente solicita información relacionada con la participación del usuario y deja 
+opcional el campo de contacto para no exigir datos adicionales.
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta: Sí, porque se utiliza un área de texto amplia que permite redactar propuestas o comentarios de 
+forma más cómoda y organizada.
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta: Sí, porque incorpora una casilla de verificación donde el usuario confirma que 
+acepta el uso de sus datos antes de enviar la información.
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta: Sí, porque el texto “Enviar participación” describe claramente la acción que se realizará al 
+presionar el botón.
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta: Sí, porque el diseño mantiene una estructura ordenada, con separación entre elementos y un 
+contraste adecuado entre el texto y el fondo.
 
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta: sería útil incorporar mensajes de ayuda 
+visibles y señalar de forma más evidente los campos obligatorios y opcionales, para que más personas
+puedan comprender y usar el formulario con facilidad y por ultimo colocar iconos en cada campo.
