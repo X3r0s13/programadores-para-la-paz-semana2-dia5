@@ -5,7 +5,7 @@ Fecha: 27 de abril del 2026
 Nombre de la rama: jose_david_casanova_lazaro
 
 1. ¿El formulario tiene un título claro?
-Respuesta: Sí, porque el encabezado “Formulario Participa” identifica de manera inmediata el propósito 
+Respuesta: Sí, porque el encabezado identifica de manera inmediata el propósito 
 del formulario y permite que el usuario entienda para qué sirve antes de interactuar con él.
 
 2. ¿El formulario explica para qué se usará la información?
